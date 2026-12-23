@@ -1,0 +1,4 @@
+python-dotenv
+pyTelegramBotAPI
+aiohttp
+psycopg2-binary

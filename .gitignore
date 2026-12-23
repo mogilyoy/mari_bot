@@ -1,0 +1,8 @@
+.env
+bot/src/keys.json
+bot/media/*.mp4
+.idea
+.env.*
+!.env.example
+.DS_Store
+__pycache__/

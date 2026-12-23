@@ -1,0 +1,6 @@
+[submodule "push/logger"]
+	path = push/logger
+	url = git@github.com:production-sevice/logger.git
+[submodule "bot/logger"]
+	path = bot/logger
+	url = git@github.com:production-sevice/logger.git
